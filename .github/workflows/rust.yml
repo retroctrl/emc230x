@@ -24,6 +24,8 @@ jobs:
       run: rustup target add thumbv7em-none-eabihf && rustup target add thumbv6m-none-eabi
     - name: Test
       run: cargo test
+    - name: Test (model)
+      run: cargo test --features model
     - name: Build (x86_64)
       run: cargo build --verbose
     - name: Build (thumbv7em-none-eabihf)

@@ -7,6 +7,9 @@
 
 //! The EMC230x device family is a fan controller with up to five independently
 //! controlled PWM fan drivers.
+//!
+//! The `model` feature adds [`model`], a model of the devices for emulators and
+//! tests on the `i2c-target` crate's `I2cTarget` trait.
 
 #![no_std]
 
@@ -32,6 +35,8 @@ use registers::*;
 
 mod constants;
 mod error;
+#[cfg(feature = "model")]
+pub mod model;
 mod probe_result;
 mod registers;
 mod util;
