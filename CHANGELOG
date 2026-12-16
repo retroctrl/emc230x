@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+### Added
+
+- Add a model of the device for emulators and tests, `model::Emc230x`, behind the `model` feature,
+  on the `i2c-target` crate's `I2cTarget` trait
+
 ## [v0.8.0] - 2026-08-09
 
 ### Added
